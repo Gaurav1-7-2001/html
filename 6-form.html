@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    
+    <header> <h1> Registration Form</h1></header>
+
+    <main>
+        <section>
+
+            <form>
+                <label >Name :</label>
+                <input type="text" placeholder="userName">
+                <br> <br>
+                <label> Password :</label>
+                <input type="password" placeholder="password">
+                <br> 
+                <!-- for radio button -->
+                <h5> Select Class</h5>
+                <label for="101">
+                    <input type="radio" value="XI Class" name="class" id="101">XI Class
+                </label>
+                <br>
+                
+                <label for="102">
+                    <input type="radio" value="XII Class" name="class" id="102">XII Class
+                </label>
+                <!-- for checkbox -->
+                <br>
+                <h5> Select Subject</h5>
+                
+                <label for="math">
+                    <input type="checkbox" value="Math" name="subject" id="101">Math
+                </label>
+                <br>
+                <label for="history">
+                    <input type="checkbox" value="history" name="subject" id="101">history
+                </label>
+               <br>
+                <label for="phy">
+                    <input type="checkbox" value="phy" name="subject" id="101">phy
+                </label>
+                <br>
+                <label for="chem">
+                    <input type="checkbox" value="chem" name="subject" id="101">chem
+                </label>
+                <br>
+                <label for="bio">
+                    <input type="checkbox" value="bio" name="subject" id="101">bio
+                </label>
+                <br><br>
+                <select name="city">
+                    <option value="delhi">delhi</option>
+                    <option value="noida">noida</option>
+                    <option value="agra">agra</option>
+                    <option value="banglore">banglore</option>
+                </select>
+                <select ></select>
+                <br><br>
+                <textarea name="feedback" id="110" placeholder="give your feedback" rows="6" cols="10">Feedback</textarea>
+                <br><br>
+                <input type="submit" value="submit">
+                
+            
+            </form>
+
+
+
+        </section>
+
+    </main>
+
+    <footer> </footer>
+</body>
+</html>
